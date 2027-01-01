@@ -1,0 +1,25 @@
+# Node
+**/node_modules/
+**/dist/
+**/build/
+
+# Java / Maven
+**/target/
+*.class
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Generated Eclipse build/output folder
+**/bin/
